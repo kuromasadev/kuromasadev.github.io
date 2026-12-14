@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Planning",
+    "slug": "planning",
+    "path": "Pages/01Planning/01Planning.html",
+    "video": "01Planning_isoFull.mp4",
+    "description": "Planning for resilient communities and a more connected public realm.",
+    "projects": [
+      "10-Step Resiliency Plan",
+      "Tunnel Vision"
+    ]
+  },
+  {
+    "name": "Architecture",
+    "slug": "architecture",
+    "path": "Pages/02Architecture/02Architecture.html",
+    "video": "02Architecture_isoFull.mp4",
+    "description": "Spaces for gathering, hospitality and everyday life.",
+    "projects": [
+      "University Food & Beverage",
+      "Margaritaville",
+      "IHG Avid Hotels"
+    ]
+  },
+  {
+    "name": "Data",
+    "slug": "data",
+    "path": "Pages/03Data/03Data.html",
+    "video": "04Research_isoFull.mp4",
+    "description": "Mapping and analysis to support better infrastructure decisions.",
+    "projects": [
+      "Transportation Improvement Program",
+      "Transit to Trailways"
+    ]
+  },
+  {
+    "name": "Design",
+    "slug": "design",
+    "path": "Pages/04Design/04Design.html",
+    "video": "03Design_isoFull.mp4",
+    "description": "Explorations in housing, urban systems and the built environment.",
+    "projects": [
+      "Sustainable Infills",
+      "Internet for All",
+      "Housing for All",
+      "Cruise Net",
+      "Co-working Tower"
+    ]
+  }
+]
