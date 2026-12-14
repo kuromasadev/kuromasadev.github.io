@@ -1,213 +1,81 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <link rel="icon" sizes="96x96" href="./Materials/Icon/Home.png">
-    <!--    site meta data-->
-    <meta charset="UTF-8">
-    <meta name = "viewport" content = "width=device-width, minimum-scale=1.0, maximum-scale = 1.0, user-scalable = no">
-    <meta name="description" content="Kuromasa: designing spaces, places and mapping everything in between.">
-    <meta name="keywords" content="HTML,CSS,JavaScript,Architecture,Planning,GIS,design">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alberto Ponce: designing spaces, places and mapping everything in between.">
+  <meta name="author" content="Alberto Ponce">
+  <meta property="og:title" content="Selected work | Alberto Ponce">
+  <meta property="og:description" content="Alberto Ponce: designing spaces, places and mapping everything in between.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://kuromasadev.github.io/Materials/Posters/planning.webp">
+  <link rel="icon" sizes="96x96" href="Materials/Icon/Home.png">
+  <link rel="stylesheet" href="css/portfolio.css">
 
-    <!--    social media meta data-->
-    <meta property="og:title" content="Alberto Ponce // urban planner & analyst, world builder" />
-    <meta property="og:type" content="product" />
-    <meta property="og:image:url" content="https://kuromasadev.github.io/Materials/Image/SocialMediaImage.png" />
-    <meta property="og:image:secure_url" content="https://kuromasadev.github.io/Materials/Image/SocialMediaImage.png" />
-    <meta property="og:url" content="https://kuromasadev.github.io" />
-    <meta property="og:description" content="designing spaces, places and mapping everything in between." />
-    <meta property="og:site_name" content="Alberto Ponce //" />
-    <meta name="author" content="Alberto Ponce" />
-
-    <link href="https://fonts.googleapis.com/css?family=Roboto+Mono:300,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <script src="JavaScript/home_navComponents.js"></script>
-    <script src="JavaScript/isoOverlayController.js"></script>
-    <script src="JavaScript/jquery-3.6.0.min.js"></script>
-    <script src="JavaScript/dropdownMenu.js"></script>
-
-
-    <title>Alberto Ponce</title>
-
-  </head>
-
-
-
-
-  <body>
-    <div id="siteDiv" class="site">
-      <div id="home-videoContainer" class="grid-container">
-        <div class="grid-item" onclick="location.href='Pages/01Planning/01Planning.html';">
-          <!--    planning-based solutions, more current work -->
-          <video id="01Planning" class="grid-video" width=100% height=100% loop muted playsinline>
-            <source src="Materials/Video/01Planning_isoFull.mp4" type="video/mp4">
-          </video>
-        </div>
-
-        <div class="grid-item" onclick="location.href='Pages/02Architecture/02Architecture.html';">
-          <!--    architecture-based solutions -->
-          <video id="02Architecture" class="grid-video" width=100% height=100% loop muted playsinline>
-            <source src="Materials/Video/02Architecture_isoFull.mp4" type="video/mp4">
-          </video>
-        </div>
-
-        <div class="grid-item" onclick="location.href='Pages/03Data/03Data.html';">
-          <!--    data stuff -->
-          <video id="03Data" class="grid-video" width=100% height=100% loop muted playsinline>
-            <source src="Materials/Video/04Research_isoFull.mp4" type="video/mp4">
-          </video>
-        </div>
-
-        <div class="grid-item" onclick="location.href='Pages/04Design/04Design.html';">
-          <!--    "design" stuff -->
-          <video id="04Design" class="grid-video" width=100% height=100% loop muted playsinline>
-            <source src="Materials/Video/03Design_isoFull.mp4" type="video/mp4">
-          </video>
-        </div>
-      </div>
-
-      <!--hover content first to show-->
-
-      <div id="02ArchitectureArrowText" class="isoPointerText" style="visibility: hidden; opacity: 0; transform: translate(-30%, -10%); transition: all 0s;">
-        <h1 class="h1-navDir" style="font-size: 80px;">
-          Architecture
-        </h1>
-      </div>
-
-      <div id="01PlanningArrowText" class="isoPointerText" style="visibility: hidden; opacity: 0; transform: translate(-40%, -10%); transition: all 0s;">
-        <h1 class="h1-navDir" style="font-size: 80px;">
-          Planning
-        </h1>
-      </div>
-
-      <div id="03DataArrowText" class="isoPointerText" style="visibility: hidden; opacity: 0; transform: translate(-25%, -10%); transition: all 0s;">
-        <h1 class="h1-navDir" style="font-size: 80px;">
-          Data
-        </h1>
-      </div>
-
-      <div id="04DesignArrowText" class="isoPointerText" style="visibility: hidden; opacity: 0; transform: translate(-30%, -10%); transition: all 0s;">
-        <h1 class="h1-navDir" style="font-size: 80px;">
-          Design
-        </h1>
-      </div>
-
- 
-      <div id="hoverInfoDiv" class="hoverInfoPos" >
-        <div class="hoverInfoWrapper">
-          <h2>
-            alberto rafael ponce
-          </h2>
-          <a href="Pages/Hello World.html" style="text-align:center;"><h3>urban planner & analyst, community and world builder</h3></a>
-  
-      </div>
-      
-
-  </body>
+  <title>Selected work | Alberto Ponce</title>
+  <script src="JavaScript/projectNavigation.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <!-- project-navigation:start -->
+  <aside class="project-sidebar" aria-label="Portfolio navigation">
+    <a class="site-name" href="index.html" aria-current="page">alberto rafael ponce</a>
+    <p class="site-tagline">Urban planner &amp; analyst.<br>Community and world builder.</p>
+    <nav class="section-nav" aria-label="Portfolio sections">
+        <a href="Pages/01Planning/01Planning.html">Planning</a>
+        <a href="Pages/02Architecture/02Architecture.html">Architecture</a>
+        <a href="Pages/03Data/03Data.html">Data</a>
+        <a href="Pages/04Design/04Design.html">Design</a>
+    </nav>
+    <nav aria-labelledby="sidebar-projects-title">
+      <h2 class="sidebar-heading" id="sidebar-projects-title">All projects</h2>
+      <ul class="project-list">
+        <li><a href="Pages/cards/10-Step%20Resiliency%20Plan.html">10-Step Resiliency Plan</a></li>
+        <li><a href="Pages/cards/Tunnel%20Vision.html">Tunnel Vision</a></li>
+        <li><a href="Pages/cards/University%20Food%20%26%20Beverage.html">University Food &amp; Beverage</a></li>
+        <li><a href="Pages/cards/Margaritaville.html">Margaritaville</a></li>
+        <li><a href="Pages/cards/IHG%20Avid%20Hotels.html">IHG Avid Hotels</a></li>
+        <li><a href="Pages/cards/Transportation%20Improvement%20Program.html">Transportation Improvement Program</a></li>
+        <li><a href="Pages/cards/Transit%20to%20Trailways.html">Transit to Trailways</a></li>
+        <li><a href="Pages/cards/Sustainable%20Infills.html">Sustainable Infills</a></li>
+        <li><a href="Pages/cards/Internet%20for%20All.html">Internet for All</a></li>
+        <li><a href="Pages/cards/Housing%20for%20All.html">Housing for All</a></li>
+        <li><a href="Pages/cards/Cruise%20Net.html">Cruise Net</a></li>
+        <li><a href="Pages/cards/Co-working%20Tower.html">Co-working Tower</a></li>
+      </ul>
+    </nav>
+    <nav class="sidebar-footer" aria-label="About and social links">
+      <a href="Pages/Hello%20World.html">About</a>
+      <a href="https://github.com/kuromasadev">GitHub</a>
+      <a href="https://www.linkedin.com/in/albrponce/">LinkedIn</a>
+    </nav>
+  </aside>
+  <!-- project-navigation:end -->
+  <main class="site-main" id="main-content" tabindex="-1">
+    <header class="page-header">
+      <p class="eyebrow">Alberto Rafael Ponce</p>
+      <h1>Spaces, places &amp;<br>everything in between.</h1>
+      <p class="page-intro">Urban planner &amp; analyst, community and world builder. Explore selected work across planning, architecture, data and design.</p>
+    </header>
+    <section class="category-grid" aria-label="Explore selected work">
+      <a class="category-card" href="Pages/01Planning/01Planning.html">
+        <img src="Materials/Posters/planning.webp" width="1280" height="720" alt="" fetchpriority="high" decoding="async">
+        <div class="category-card-label"><h2>Planning</h2><span>2 projects ↗</span></div>
+      </a>
+      <a class="category-card" href="Pages/02Architecture/02Architecture.html">
+        <img src="Materials/Posters/architecture.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+        <div class="category-card-label"><h2>Architecture</h2><span>3 projects ↗</span></div>
+      </a>
+      <a class="category-card" href="Pages/03Data/03Data.html">
+        <img src="Materials/Posters/data.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+        <div class="category-card-label"><h2>Data</h2><span>2 projects ↗</span></div>
+      </a>
+      <a class="category-card" href="Pages/04Design/04Design.html">
+        <img src="Materials/Posters/design.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+        <div class="category-card-label"><h2>Design</h2><span>5 projects ↗</span></div>
+      </a>
+    </section>
+    <footer class="site-footer">Alberto Rafael Ponce · Urban planner &amp; analyst, community and world builder</footer>
+  </main>
+</body>
 </html>
-
-<script type="text/javascript">
-
-  overflowController();
-
-      // Play videos on user interaction (click)
-      function playVideo(videoId) {
-      const video = document.getElementById(videoId);
-      video.play();
-    }
-
-    document.querySelectorAll('.grid-item').forEach((item, index) => {
-      item.addEventListener('click', () => {
-        const videoId = videoList[index].id;
-        playVideo(videoId);
-      });
-    });
-
-
-  // console.log("reading");
-
-  const Design = document.getElementById("04Design");
-  const Architecture = document.getElementById("02Architecture");
-  const Planning = document.getElementById("01Planning");
-  const Data = document.getElementById("03Data");
-  let videoList = [Design, Architecture, Planning, Data];
-
-  // console.log(videoList);
-
-  let vidReady = [false, false, false, false];
-
-  // console.log(vidReady);
-  // Mobile
-  if(/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)) {
-    videoList.forEach(function(elem){
-      elem.play();
-    });
-  } else {
-    for (let i = 0; i < videoList.length; i++){
-      videoList[i].addEventListener("canplaythrough", function(){
-        vidReady[i] = true;
-        console.log(vidReady);
-      });
-    }
-  }
-  
-  var simulVidPlayer = setInterval(() => {
-    var trueChecker = arr => arr.every(v => v === true);
-
-    if (trueChecker(vidReady) === true) {
-      videoList.forEach(function(elem){
-        elem.play();
-        console.log("Play");
-        clearInterval(simulVidPlayer);
-      });
-      // clearInterval(simulVidPlayer);
-    }
-  }, 100)
-
-
-  //hover cursor change
-
-  $(document).mousemove(function (e) {
-    // $(".pointer").css({ left: e.pageX, top: e.pageY });
-    $(".isoPointerText").css({ left: e.pageX, top: e.pageY });
-  });
-
-  $("#02Architecture").hover(function(){
-            showUp(document.getElementById("02ArchitectureArrowText"));
-            cursorShyAway();
-          },
-
-          function(){
-            shyAway(document.getElementById("02ArchitectureArrowText"));
-            cursorShowUp();
-          });
-
-  $("#01Planning").hover(function(){
-            showUp(document.getElementById("01PlanningArrowText"));
-            cursorShyAway();
-          },
-
-          function(){
-            shyAway(document.getElementById("01PlanningArrowText"));
-            cursorShowUp();
-          });
-
-  $("#03Data").hover(function(){
-            showUp(document.getElementById("03DataArrowText"));
-            cursorShyAway();
-          },
-
-          function(){
-            shyAway(document.getElementById("03DataArrowText"));
-            cursorShowUp();
-          });
-
-  $("#04Design").hover(function(){
-            showUp(document.getElementById("04DesignArrowText"));
-            cursorShyAway();
-          },
-
-          function(){
-            shyAway(document.getElementById("04DesignArrowText"));
-            cursorShowUp();
-          });
-</script>
